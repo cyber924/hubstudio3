@@ -1,0 +1,36 @@
+{
+  "protocol": "pound-observe-v1",
+  "revision": "2",
+  "name": "hubstudio3",
+  "projectId": "studio-9240700230-1dd9a",
+  "loginPath": "/studio",
+  "firebaseConfig": {
+    "projectId": "studio-9240700230-1dd9a",
+    "apiKey": "AIzaSyDEpFAsf1fI65xXklKYsukAWFYw5bzaHyc",
+    "authDomain": "studio-9240700230-1dd9a.firebaseapp.com"
+  },
+  "collections": [
+    {
+      "path": "contentProjects",
+      "type": "contentProjects",
+      "ownerFields": [
+        "ownerId"
+      ]
+    },
+    {
+      "path": "publishedContents",
+      "type": "publishedContents",
+      "ownerFields": [
+        "ownerId"
+      ]
+    },
+    {
+      "path": "images",
+      "type": "images",
+      "ownerFields": []
+    }
+  ],
+  "sessionStorageKey": "hub3_session",
+  "schemaCommit": "afff89a28f67c1bb18f566ef621e41af180742c0",
+  "schemaCoverage": "소스에 명시된 경로; 동적으로 생성된 추가 경로는 포함되지 않을 수 있음"
+}
