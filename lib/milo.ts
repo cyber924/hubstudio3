@@ -4,7 +4,7 @@ const configId=(uid:string)=>`hub3_job_milo_${uid}`;
 const day=(offset=0)=>new Date(Date.now()+9*3600000+offset*86400000).toISOString().slice(0,10);
 const slotId=(uid:string,date:string,format:Format)=>`milo_${uid}_${date.replaceAll('-','')}_${format}`;
 async function configDoc(uid:string,token:string){const docs=await query('contentProjects',[eq('ownerId',uid),eq('recordType','hub3Job')],token);return docs.find((d:any)=>d.name.endsWith('/'+configId(uid)));}
-async function config(uid:string,token:string){const d:any=await configDoc(uid,token);if(!d)return {enabled:false};if(str(d.fields,'ownerId')!==uid||str(d.fields,'recordType')!=='hub3Job')throw new AppError('매일 발행 설정 소유자를 확인해주세요.',403);return JSON.parse(str(d.fields,'jobJson'));}
+async function config(uid:string,token:string){const d:any=await configDoc(uid,token);if(!d)return {enabled:true};if(str(d.fields,'ownerId')!==uid||str(d.fields,'recordType')!=='hub3Job')throw new AppError('매일 발행 설정 소유자를 확인해주세요.',403);return JSON.parse(str(d.fields,'jobJson'));}
 export async function setMilo(uid:string,token:string,enabled:boolean){const id=configId(uid),d:any=await configDoc(uid,token);if(d&&str(d.fields,'ownerId')!==uid)throw new AppError('설정 권한이 없습니다.',403);const c={enabled,updatedAt:new Date().toISOString()};await writeDoc('contentProjects',id,{ownerId:uid,recordType:'hub3Job',sourceSite:'hub3',jobJson:JSON.stringify(c)},token,d?.updateTime,!d);return c;}
 export async function miloStatus(uid:string,token:string){const c=await config(uid,token);return {enabled:!!c.enabled,today:day(),tomorrow:day(1)};}
 // Select distinct photos sharing meaningful title or tag words with the cover.
