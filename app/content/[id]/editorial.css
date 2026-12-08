@@ -81,7 +81,7 @@
   .public-reading--article .public-actions .outlined{padding:8px 11px;font-size:11px}
   .public-reading--article .article .document-cover{padding:23px 18px 17px}
   .public-reading--article .article .cover-copy{padding:23px 0 16px}
-  .public-reading--article .article .cover-copy h1{font-size:16px;letter-spacing:-.4px}
+  .public-reading--article .article .cover-copy h1{font-size:18px;letter-spacing:-.4px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:normal}
   .public-reading--article .article .cover-copy p{font-size:12px}
   .public-reading--article .article .document-content{padding:28px 20px 34px}
   .public-reading--article .article .document-intro p{font-size:14px}

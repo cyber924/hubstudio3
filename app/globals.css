@@ -18,3 +18,17 @@
 .milo-panel{margin-top:24px;padding:18px;border:1px solid #dbe4d6;border-radius:14px;background:#f8faf6}.milo-panel h2{font-size:16px;margin:0 0 8px}.milo-panel h3{font-size:13px;margin:12px 0}.milo-panel p{font-size:12px;line-height:1.6;color:#617063}.milo-panel label{display:block;font-size:12px;margin:10px 0}.milo-panel select,.milo-panel input{display:block;width:100%;margin-top:5px;padding:8px;border:1px solid #d8e1d5;border-radius:7px;background:white}.milo-panel hr{border:0;border-top:1px solid #e0e8dd;margin:16px 0}.milo-list{max-height:230px;overflow:auto}.milo-list>div{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #e9eee7;font-size:12px}.milo-list span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.milo-list small{white-space:nowrap;color:#64805d}.milo-panel .milo-error{color:#ad3e35}
 
 .project-cover-edit,.project-image-edit{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}.project-cover-edit img,.project-image-edit img{width:100px;height:72px;object-fit:cover;border-radius:8px;border:1px solid #dbe4d6}.project-image-picker{width:min(760px,94vw);max-height:85vh;overflow:auto}.project-image-picker>input{width:100%;margin:12px 0;padding:11px;border:1px solid #cedccc;border-radius:9px}.project-image-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px;max-height:48vh;overflow:auto;margin-bottom:16px}.project-image-grid button{padding:0;border:1px solid #dbe4d6;border-radius:10px;overflow:hidden;text-align:left;background:#fff;cursor:pointer}.project-image-grid button:hover,.project-image-grid button:focus-visible{outline:2px solid #638d4b}.project-image-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}.project-image-grid span{display:block;padding:8px;font-size:12px;color:#243b30;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* 모바일에서 공개 메뉴와 전자책·SNS 콘텐츠가 화면 폭에 맞게 표시됩니다. */
+@media(max-width:640px){
+  .journal-top{flex-wrap:wrap;gap:12px}
+  .journal-top-actions{width:100%;min-width:0;flex-wrap:wrap;gap:8px 16px;line-height:1.5}
+  .journal-top-actions>a{padding:5px 0}
+  .journal-nav{flex-wrap:wrap;justify-content:flex-start;gap:8px 18px}
+  .journal-nav a{padding:5px 0}
+  .journal-card h2,.journal-lead h2,.cover-copy h1,.published-social h1,.published-feed h2{overflow-wrap:anywhere;word-break:normal}
+  .public-reading .document-preview,.public-reading .document-paper,.published-social,.published-feed{min-width:0;max-width:100%}
+  .public-reading .cover-copy h1,.public-reading .published-social h1{font-size:22px;line-height:1.5}
+  .public-reading .document-chapter p,.published-feed p{overflow-wrap:anywhere}
+  .hashtags{flex-wrap:wrap;overflow-wrap:anywhere}
+}
