@@ -1,3 +1,4 @@
+import MiloAdSlot from "../../../components/MiloAdSlot";
 import {notFound} from 'next/navigation';
 import {publication} from '../../../lib/server';
 import {publishedProjects,SITE_ORIGIN,publicationUrl,photoUrl,excerpt,jsonLd,contentSchema} from '../../../lib/publication';
@@ -66,7 +67,7 @@ export default async function Page({params}:any) {
           </div>
           <aside className="editorial-sidebar" aria-label="기사 부가 정보 및 광고">
             <div className="editorial-sidebar-sticky">
-              <section className="editorial-promo" aria-label="샘플 광고">
+              <MiloAdSlot slot="hubstudioai-detail"><section className="editorial-promo" aria-label="샘플 광고">
                 <span className="editorial-ad-label">광고 · 샘플</span>
                 <div className="editorial-promo-mark" aria-hidden="true"><span>h<span>3</span></span><i/><i/><i/></div>
                 <p className="editorial-promo-eyebrow">HUB3 CREATIVE STUDIO</p>
@@ -74,7 +75,7 @@ export default async function Page({params}:any) {
                 <p>한 장의 사진에서 시작하는 전문 기사, 전자책과 소셜 콘텐츠 제작.</p>
                 <a href="/studio" className="editorial-promo-button">스튜디오 바로가기 <span aria-hidden="true">↗</span></a>
                 <small>광고 영역 디자인 예시 · 외부 광고 미연결</small>
-              </section>
+              </section></MiloAdSlot>
               {p.content.sections?.length>0&&(
                 <nav className="editorial-index" aria-label="기사 목차">
                   <span className="editorial-index-label">IN THIS ARTICLE</span>
