@@ -1,3 +1,4 @@
+import MiloSmartTagScript from "next/script";
 import type { Metadata } from "next";
 import "./globals.css";
 import MiloVisit from "./MiloVisit";
@@ -22,7 +23,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className="antialiased">{children}<MiloVisit/></body>
+      <body className="antialiased">{children}<MiloVisit/><MiloSmartTagScript src="/milo-smart-tags.js?v=1" strategy="afterInteractive" /></body>
     </html>
   );
 }
