@@ -100,3 +100,37 @@
   .public-reading--article .article .cover-copy h1{white-space:normal;overflow:visible;text-overflow:clip;font-size:26pt;line-height:1.4;overflow-wrap:anywhere}
   .public-reading--article .article .document-cover>img{max-height:120mm}
 }
+
+/* Compact public reader controls and paper-friendly output. */
+@media screen and (max-width:560px){
+ .public-reading .public-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 0}
+ .public-reading .public-actions .brand{min-width:0;gap:8px}
+ .public-reading .public-actions .brand b{font-size:12px;white-space:nowrap}
+ .public-reading .public-actions .brand-symbol{width:34px;height:34px;flex:none;font-size:23px}
+ .public-reading .public-actions>div{display:flex;align-items:center;gap:8px;flex:none}
+ .public-reading .public-actions>div>a{display:none}
+ .public-reading .public-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 11px;font-size:12px;white-space:nowrap}
+ .public-reading .reading-breadcrumb{margin:10px 0 18px}
+ .public-reading .document-cover{padding:22px 18px 16px}
+ .public-reading .cover-copy{padding:22px 0 18px}
+ .public-reading .cover-copy h1{font-size:clamp(21px,5.5vw,26px);line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}
+ .public-reading .cover-copy p{font-size:14px;line-height:1.7}
+ .public-reading .document-content{padding:24px 18px}
+ .public-reading .document-chapter p{font-size:15px;line-height:1.9}
+ .public-reading .document-cover>img,.public-reading .document-chapter img{height:auto;max-width:100%}
+}
+@media print{
+ @page{size:A4;margin:14mm}
+ .public-reading{width:auto!important;max-width:none!important;padding:0!important;margin:0!important}
+ .public-reading .public-actions,.public-reading .reading-breadcrumb,.public-reading .reading-related,.public-reading .editorial-sidebar,.public-reading .book-toc{display:none!important}
+ .public-reading .document-preview,.public-reading .editorial-grid{display:block!important}
+ .public-reading .document-paper{width:100%;border:0;box-shadow:none;overflow:visible!important}
+ .public-reading .document-cover{min-height:0;padding:10mm 4mm;break-after:page}
+ .public-reading .cover-copy h1,.public-reading--article .article .cover-copy h1{white-space:normal;overflow:visible;text-overflow:clip;max-width:none;font-size:24pt;line-height:1.4;overflow-wrap:anywhere}
+ .public-reading .document-cover>img,.public-reading .document-chapter img{width:auto;max-width:100%;height:auto;max-height:115mm;object-fit:contain}
+ .public-reading .document-content{padding:4mm}
+ .public-reading .document-chapter{break-before:auto;margin:8mm 0}
+ .public-reading .chapter-heading{break-after:avoid}
+ .public-reading .document-chapter figure{break-inside:avoid}
+ .public-reading p{orphans:3;widows:3}
+}
