@@ -54,6 +54,7 @@ Next.js 표준 Node 런타임입니다. Vinext/Vite/Cloudflare Workers 설정은
 | `IMAGE_HUB_API_KEY` | `.env.example`의 기존 웹 API 키 |
 | `GENERATION_GATEWAY_URL` | `https://hubstudio-six.vercel.app/api/generate-blog` — 일반 수동 제작용 기존 엔진 대체 경로 |
 | `GEMINI_API_KEY` | 본인의 Gemini API 키. **매일 자동 제작에는 필수**. 로그인 토큰이 없는 서버 작업이므로 기존 엔진 대체 경로에 의존하지 않습니다. |
+| `GEMINI_FREE_KEY` | 선택: 서버용 무료 키. 기존 모델·요청 그대로 무료 우선, 한도·일시 장애·키/모델 접근 오류에 기존 유료 키로 자동 전환. |
 | `GEMINI_MODEL` | `gemini-2.5-flash` 기본값. 해당 키에서 이용 가능한 모델로 변경 가능 |
 | `FIREBASE_PROJECT_ID` | `studio-9240700230-1dd9a` — 서버 계정 프로젝트 확인 |
 | `FIREBASE_CLIENT_EMAIL` | 아래 서비스 계정 JSON의 `client_email` |
